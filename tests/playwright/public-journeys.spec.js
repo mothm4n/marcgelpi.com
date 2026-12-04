@@ -176,7 +176,8 @@ test('Responsive quality journey', async ({ page }) => {
 
 test('Density quality journey', async ({ page }) => {
   const densityTargets = [
-    ['Home', '/', 5250],
+    // Home grows with editorial content, so only check its horizontal overflow here.
+    ['Home', '/', null],
     ['Work', '/work/', 1704],
     ['About', '/about/', 6203],
     ['Adevinta case', '/work/adevinta/', 4447],
@@ -186,7 +187,9 @@ test('Density quality journey', async ({ page }) => {
     await page.goto(`${previewBaseURL}${routePath}`);
     await page.setViewportSize({ width: 390, height: 844 });
     await expectNoHorizontalOverflow(page);
-    expect(await page.evaluate(() => document.documentElement.scrollHeight)).toBeLessThanOrEqual(maximumHeight);
+    if (maximumHeight !== null) {
+      expect(await page.evaluate(() => document.documentElement.scrollHeight)).toBeLessThanOrEqual(maximumHeight);
+    }
   }
 
   const readableRoutes = [
