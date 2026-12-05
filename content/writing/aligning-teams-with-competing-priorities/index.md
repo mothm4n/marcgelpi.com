@@ -58,6 +58,8 @@ Managing demand turns separate requests into work we can commit to doing.
 
 In our [work across Adevinta](/work/adevinta/), quarterly alignment helped surface dependencies and coordinate cross-border workstreams. That work depended on leaders, managers, coaches and teams across the group.
 
+If agreeing what teams should work towards is the first hurdle, here’s [how to get buy-in for a first OKR cycle](/resources/how-to-sell-okrs/) with a proposal you can take to your manager.
+
 For the next contested priority:
 
 1. Agree which shared outcome guides the choice.

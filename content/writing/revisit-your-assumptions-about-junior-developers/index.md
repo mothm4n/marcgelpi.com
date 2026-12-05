@@ -58,7 +58,7 @@ AI can let a junior produce a much larger change. I would scale review and safeg
 
 ## Give newcomers a path to judgment
 
-Developing those capabilities also requires opportunities to practise them.
+Developing those capabilities takes opportunities to practise and [time for experienced engineers to teach](/writing/make-room-for-tomorrows-senior-engineers/).
 
 [Anthropic's internal employment study](https://www.anthropic.com/research/employment-at-anthropic) reports a smaller proportion of junior technical hires and greater emphasis on autonomy and judgment in hiring evaluations. This describes one rapidly growing AI company. It does not establish the future of entry-level work across the profession.
 

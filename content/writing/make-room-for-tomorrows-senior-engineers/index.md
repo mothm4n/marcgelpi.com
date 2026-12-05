@@ -51,6 +51,8 @@ Protected time needs to support real decisions. I want juniors to practise choos
 
 Consider a junior responsible for a small improvement to a user workflow. The junior and senior agree the scope, the checks needed and which decisions require review.
 
+Start by [revisiting how much experience the task really requires](/writing/revisit-your-assumptions-about-junior-developers/). That helps you decide which choices the junior can make and where they need support.
+
 The junior might use AI to implement an approach and run the checks. I would ask them to explain what they expected, what happened and how that changes their next decision.
 
 The senior helps them identify missed consequences and question their reasoning, while leaving them room to decide within the agreed scope. If the senior supplies every answer, the junior has less opportunity to practise deciding.

@@ -74,6 +74,8 @@ The company should provide suitable tools and protect time to learn how to solve
 
 I would accept delivering less for a while if that investment helped the team develop judgment and autonomy. The aim is to strengthen its ability to make better decisions later.
 
+For junior developers, that can start with [explaining what a task requires and giving them a way to test it](/writing/revisit-your-assumptions-about-junior-developers/).
+
 Professionals have responsibilities too: try the tools with an open mind, review what they generate and take responsibility for the result. Sharing what we learn and adapting how we work helps the team finish.
 
 AI also gives us a reason to revisit the boundaries of our specialties. [T-shaped professionals](https://chiefexecutive.net/ideo-ceo-tim-brown-t-shaped-stars-the-backbone-of-ideoaes-collaborative-culture__trashed/amp/) combine depth in one area with the ability to collaborate across others.

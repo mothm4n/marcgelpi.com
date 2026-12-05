@@ -49,3 +49,5 @@ publication:
       basis: "recollection"
       source: "Confirmed personal-brand handoff, collaboration guardrail"
 ---
+
+For a separate startup example, see [how a team clarified who could decide as it scaled](/writing/scaling-without-bureaucracy/).

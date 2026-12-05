@@ -2,6 +2,12 @@
 title: "Writing"
 description: "Notes on organizational effectiveness, decisions, and evidence-based change."
 draft: false
+reading_group:
+  title: "Decision rights and team autonomy"
+  pages:
+    - /writing/scaling-without-bureaucracy
+    - /writing/before-empowered-product-teams
+    - /writing/building-team-autonomy-with-legal
 publication:
   status: "approved"
   reviewed_by: "Marc Gelpí"

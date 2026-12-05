@@ -156,7 +156,7 @@ A useful product decision should make four things clear:
 1. What we know.
 2. What we don’t know.
 3. Why this is the best bet now.
-4. What would make us change our mind.
+4. [What would make us change our mind](/writing/scaling-without-bureaucracy/).
 
 That gives the team more than a conclusion.
 

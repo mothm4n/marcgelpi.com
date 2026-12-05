@@ -52,6 +52,27 @@
   margin: 0;
 }
 
+.writing-topic {
+  max-width: 86rem;
+  margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+}
+
+.writing-topic h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  font-weight: 500;
+}
+
+.writing-topic ul {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+}
+
+.writing-topic li + li {
+  margin-top: 0.4rem;
+}
+
 .writing-archive {
   max-width: 86rem;
   margin-inline: auto;

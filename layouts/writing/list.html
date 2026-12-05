@@ -2,8 +2,25 @@
   <article class="writing-index">
     {{ partial "editorial-index-header.html" (dict "Page" . "Eyebrow" "Ideas in practice") }}
 
+    {{ $articles := .RegularPages }}
+    {{ with .Params.reading_group }}
+      {{ $group := where $articles "Path" "in" .pages }}
+      {{ if $group }}
+        <section class="writing-topic" aria-labelledby="writing-topic-title">
+          <h2 id="writing-topic-title">{{ .title }}</h2>
+          <ul>
+            {{ range .pages }}
+              {{ range where $group "Path" . }}
+                <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+              {{ end }}
+            {{ end }}
+          </ul>
+        </section>
+      {{ end }}
+    {{ end }}
+
     <ol class="writing-archive editorial-list" reversed>
-      {{ range .RegularPages.ByDate.Reverse }}
+      {{ range $articles.ByDate.Reverse }}
         <li>
           <a href="{{ .RelPermalink }}">
             {{ partial "editorial-date.html" .Date }}
