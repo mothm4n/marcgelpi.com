@@ -177,13 +177,26 @@
   border-top: 1px solid currentColor;
   border-bottom: 1px solid currentColor;
   text-decoration: none;
-  transition: color 180ms ease, padding-inline 180ms ease;
+  transition: color 180ms ease;
 }
 
 .home-feature-link:hover,
 .home-feature-link:focus-visible {
-  padding-inline: 0.75rem;
   color: var(--copper);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-feature-link > :not(.home-item-arrow) {
+    transition: transform 180ms ease;
+  }
+
+  .home-feature-link:is(:hover, :focus-visible) > :not(.home-item-arrow) {
+    transform: translateX(0.75rem);
+  }
+
+  .home-feature-link:is(:hover, :focus-visible) > .home-item-arrow {
+    transform: translateX(-0.75rem);
+  }
 }
 
 .home-writing .home-feature-link:hover,
